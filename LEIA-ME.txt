@@ -1,0 +1,6 @@
+FLY WEB PARA ANDROID (WebView / Chromium do sistema)
+
+1. Crie um repositorio novo no GitHub e suba TODO o conteudo desta pasta.
+2. Aba Actions -> "Build Android" -> Run workflow (ou crie o workflow colando o android.yml).
+3. Quando ficar verde: Artifacts -> FlyWeb-Android -> baixe, extraia e envie o .apk para o celular.
+4. No celular, abra o .apk e permita "instalar apps desconhecidos" quando pedir.
